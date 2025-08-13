@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi There - I'm Lisa
 
-<!--
-**ls-docs/ls-docs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Technical Writer with extensive experience creating customer-facing documentation for SaaS and self-service platforms. My work focuses on writing clear, task-based content that helps users succeed and supports scaling product teams.
 
-Here are some ideas to get you started:
+## What I Do
+- Create end-user documentation with a structured, user-friendly approach
+- Work closely with product managers, designers, and engineers
+- Contribute ideas to improve support content
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus Areas
+- Self-service product documentation
+- Customer experience through clear, accessible content
+- Scalable content systems that grow with the product
+- Continuous improvement based on user feedback
+
+Thanks for stopping by!
+
